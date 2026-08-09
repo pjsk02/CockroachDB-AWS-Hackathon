@@ -1,0 +1,10 @@
+# Owner A — Concord gate, MCP server, outbox publisher.
+fastapi
+uvicorn[standard]
+psycopg[binary,pool]
+pydantic
+numpy
+httpx
+mcp
+pytest
+ruff

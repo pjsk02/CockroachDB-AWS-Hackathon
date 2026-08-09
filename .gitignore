@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+
+.venv/
+venv/
+env/*.env
+!env/*.env.example
+
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+results/*
+!results/.gitkeep
+
+# --- B APPENDS BELOW THIS LINE ---

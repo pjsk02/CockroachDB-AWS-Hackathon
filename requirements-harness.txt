@@ -1,0 +1,9 @@
+# Owner B — Hermes backend, embeddings, falsification harness, dashboard.
+httpx
+numpy
+pandas
+matplotlib
+pyyaml
+boto3
+pytest
+ruff
